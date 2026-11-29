@@ -1,0 +1,7 @@
+:root { --fundo:#faf7f0; --texto:#2b2620; --fraco:#6b6257; --destaque:#8a3b12; }
+@media (prefers-color-scheme: dark) { :root { --fundo:#1c1a17; --texto:#ece6dc; --fraco:#a89f93; --destaque:#e0915f; } }
+body { margin:0; background:var(--fundo); color:var(--texto); font:17px/1.6 Georgia, "Times New Roman", serif; }
+main { max-width:680px; margin:0 auto; padding:40px 16px 60px; }
+h1 { font-size:2rem; margin:0 0 4px; } h2 { font-size:1.2rem; margin-top:2em; }
+a { color:var(--destaque); } .fraco { color:var(--fraco); font-size:.95rem; }
+nav { margin-bottom:28px; font-size:.95rem; } nav a { margin-right:16px; }
