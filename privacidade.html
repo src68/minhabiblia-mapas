@@ -18,9 +18,10 @@ ferramentas de análise e não envia esses dados ao desenvolvedor nem a terceiro
 <h2>Entrar com Google (opcional)</h2>
 <p>Se você escolher sincronizar pela conta Google, o aplicativo pede apenas a permissão
 <code>drive.appdata</code>, que dá acesso somente à pasta privada do aplicativo no seu Google Drive. Nela é
-gravado um único arquivo (<code>BibliaWin-sincronizacao.json</code>) com os dados pessoais listados acima, para
-que o PC e o celular fiquem iguais. O aplicativo não vê, não lê e não altera nenhum outro arquivo do seu Drive.
-Também lê o endereço de e-mail da conta, apenas para mostrar qual conta está conectada.</p>
+gravado um único arquivo (<code>BibliaWin-sincronizacao.json</code>) com os dados pessoais listados acima e com
+o provedor e os modelos de IA escolhidos (sem as chaves de API), para que o PC e o celular fiquem iguais.
+O aplicativo não vê, não lê e não altera nenhum outro arquivo do seu Drive. Também lê o endereço de e-mail da
+conta, apenas para mostrar qual conta está conectada.</p>
 <p>A autorização fica guardada só no seu aparelho. Você pode desconectar a qualquer momento pelo botão
 "Sair da conta" nas configurações do aplicativo ou em
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Para apagar o arquivo
@@ -29,12 +30,32 @@ do Drive, abra o Google Drive na web, vá em Configurações ▸ Gerenciar apps 
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos
 Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
 
+<h2>Perguntas à IA (opcional)</h2>
+<p>O recurso "Perguntar à IA" só funciona se você escolher um provedor — Google Gemini, Groq, OpenAI (ChatGPT) ou
+Anthropic (Claude) — e colar a sua própria chave de API dele.</p>
+<ul>
+<li><b>As chaves ficam só no seu aparelho:</b> no Windows, cifradas pelo próprio Windows na pasta do seu usuário do
+aplicativo; no Android, no armazenamento seguro do sistema. Não entram na sincronização, não vão para a nuvem e
+não são enviadas ao desenvolvedor.</li>
+<li><b>O que é enviado ao provedor:</b> quando você faz uma pergunta, o aplicativo envia ao provedor escolhido a
+sua chave, a pergunta, a conversa daquela janela, a passagem que você está lendo e os trechos dos seus módulos
+(Bíblias, comentários, dicionários) que a IA consultar para responder. Nada disso é enviado ao desenvolvedor.</li>
+<li><b>Como o provedor trata esses dados</b> depende da política dele e do seu plano (em alguns planos gratuitos,
+o provedor pode usar as conversas para melhorar os produtos dele). Consulte a política do provedor escolhido.</li>
+<li><b>Planos pagos são de sua responsabilidade:</b> a cobrança é feita pelo provedor, na sua conta.</li>
+</ul>
+
 <h2>Downloads de módulos e mapas</h2>
 <p>Ao baixar módulos ou mapas, o aplicativo acessa os endereços dos repositórios escolhidos (por exemplo,
 mybible.zone e GitHub), que recebem as informações normais de qualquer download, como o endereço IP.</p>
 
+<h2>Atualizações</h2>
+<p>Para avisar de versões novas, o aplicativo consulta a página de lançamentos no GitHub (no Windows, ao abrir;
+no Android, uma vez por dia). O GitHub recebe as informações normais de qualquer acesso, como o endereço IP;
+nenhum dado pessoal é enviado.</p>
+
 <h2>Contato</h2>
 <p>Dúvidas sobre esta política: abra uma questão em
-<a href="https://github.com/src68/minhabiblia-mapas/issues">github.com/src68/minhabiblia-mapas/issues</a>.</p>
+<a href="https://github.com/src68/minhabiblia-app/issues">github.com/src68/minhabiblia-app/issues</a>.</p>
 </main></body>
 </html>
